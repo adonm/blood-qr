@@ -223,19 +223,18 @@ priv struct Spec {
     data_cw: u64
     ec_cw: u64
     blocks: u64
-    max_bytes: u64
 }
 
 priv fn spec_for_len(byte_len: u64) -> Option<Spec> {
-    if byte_len <= 17 { return .Some(Spec { version: 1, size: 21, data_cw: 19, ec_cw: 7, blocks: 1, max_bytes: 17 }) }
-    if byte_len <= 32 { return .Some(Spec { version: 2, size: 25, data_cw: 34, ec_cw: 10, blocks: 1, max_bytes: 32 }) }
-    if byte_len <= 53 { return .Some(Spec { version: 3, size: 29, data_cw: 55, ec_cw: 15, blocks: 1, max_bytes: 53 }) }
-    if byte_len <= 78 { return .Some(Spec { version: 4, size: 33, data_cw: 80, ec_cw: 20, blocks: 1, max_bytes: 78 }) }
-    if byte_len <= 106 { return .Some(Spec { version: 5, size: 37, data_cw: 108, ec_cw: 26, blocks: 1, max_bytes: 106 }) }
-    if byte_len <= 134 { return .Some(Spec { version: 6, size: 41, data_cw: 136, ec_cw: 18, blocks: 2, max_bytes: 134 }) }
-    if byte_len <= 154 { return .Some(Spec { version: 7, size: 45, data_cw: 156, ec_cw: 20, blocks: 2, max_bytes: 154 }) }
-    if byte_len <= 192 { return .Some(Spec { version: 8, size: 49, data_cw: 194, ec_cw: 24, blocks: 2, max_bytes: 192 }) }
-    if byte_len <= 230 { return .Some(Spec { version: 9, size: 53, data_cw: 232, ec_cw: 30, blocks: 2, max_bytes: 230 }) }
+    if byte_len <= 17 { return .Some(Spec { version: 1, size: 21, data_cw: 19, ec_cw: 7, blocks: 1 }) }
+    if byte_len <= 32 { return .Some(Spec { version: 2, size: 25, data_cw: 34, ec_cw: 10, blocks: 1 }) }
+    if byte_len <= 53 { return .Some(Spec { version: 3, size: 29, data_cw: 55, ec_cw: 15, blocks: 1 }) }
+    if byte_len <= 78 { return .Some(Spec { version: 4, size: 33, data_cw: 80, ec_cw: 20, blocks: 1 }) }
+    if byte_len <= 106 { return .Some(Spec { version: 5, size: 37, data_cw: 108, ec_cw: 26, blocks: 1 }) }
+    if byte_len <= 134 { return .Some(Spec { version: 6, size: 41, data_cw: 136, ec_cw: 18, blocks: 2 }) }
+    if byte_len <= 154 { return .Some(Spec { version: 7, size: 45, data_cw: 156, ec_cw: 20, blocks: 2 }) }
+    if byte_len <= 192 { return .Some(Spec { version: 8, size: 49, data_cw: 194, ec_cw: 24, blocks: 2 }) }
+    if byte_len <= 230 { return .Some(Spec { version: 9, size: 53, data_cw: 232, ec_cw: 30, blocks: 2 }) }
     .None
 }
 
