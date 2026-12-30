@@ -1,5 +1,7 @@
 # blood-qr (`qr`)
 
+[![BloodPkg](https://bloodpkg.org/badge/adonm/blood-qr.svg)](https://bloodpkg.org/pkg/adonm/blood-qr/)
+
 Pure-[Blood](https://github.com/anomalyco/blood) (`caps: []`, zero dependencies, zero `unsafe`) **ISO/IEC 18004 QR Code** encoder (Versions 1–9, Error Correction Level L, Byte mode) and compact UTF-8 half-block terminal renderer.
 
 ## Features
