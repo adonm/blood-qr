@@ -2,4 +2,5 @@ Package {
     name: "qr"
     version: "0.1.0"
     caps: []
+    toolchain: "0.0.28"
 }

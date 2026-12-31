@@ -12,7 +12,7 @@ Pure-[Blood](https://github.com/anomalyco/blood) (`caps: []`, zero dependencies,
 
 ## Installation
 
-Add `qr` to your Blood package (targets Blood `v0.0.26`):
+Add `qr` to your Blood package (targets Blood `v0.0.28`):
 
 ```sh
 blood pkg add --name qr github:adonm/blood-qr@v0.1.0
